@@ -1,0 +1,10 @@
+# Obsidian volatile UI state (per-user, changes constantly)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+
+# OS / cloud sync cruft
+Thumbs.db
+.DS_Store
+desktop.ini
